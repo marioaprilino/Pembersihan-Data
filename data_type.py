@@ -10,7 +10,7 @@ cek_tipe_data = df[["ReleaseYear", "ReleaseDate", "is_Digital_game", "is_Physica
 print(f"Jenis tipe data : \n{cek_tipe_data}")
 print()
 
-#Ubah tipe data pada kolom 'ReleaseYear' agar menjadi interger
+#Ubah tipe data pada kolom agar sesuai
 df["ReleaseYear"] = df["ReleaseYear"].astype("Int64")
 df["ReleaseDate"] = pd.to_datetime(df["ReleaseDate"])
 df["is_Digital_game"] = df["is_Digital_game"].astype(bool)

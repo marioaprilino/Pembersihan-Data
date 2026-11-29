@@ -1,8 +1,9 @@
+#import library yang dibutuhkan
 import pandas as pd
 from pathlib import Path
 
 #Membaca Data Dengan Pandas
-df = pd.read_csv(Path("Data_Bersih")/"playstation_4_games.csv")
+df = pd.read_csv(Path("Data_Mentah")/"playstation_4_games.csv")
 
 #Karena terdapat kolom ID yang selalu berbeda perintah data duplicated dilakukan pada kolom GamePSID
 #Mengecek jumlah data duplicate pada kolom GamePSID

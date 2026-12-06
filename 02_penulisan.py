@@ -3,7 +3,7 @@ import pandas as pd
 from pathlib import Path
 
 #Membaca Data Dengan Pandas
-df = pd.read_csv(Path("Data_Perbaikan")/"Perbaikan_Data_Duplicate.csv")
+df = pd.read_csv(Path("Data_Perbaikan")/"01_Perbaikan_Data_Duplicate.csv")
 
 #Mengecek Penulisan Pada Kolom "Medium"
 penulisan_medium = df["Medium"].value_counts()
@@ -18,4 +18,4 @@ setelah_perbaikan = df["Medium"].value_counts()
 print(f"Penulisan Pada kolom 'Medium' setelah perbaikan : \n{setelah_perbaikan}")
 
 #Simpan Hasil
-df.to_csv(Path("Data_Perbaikan")/"Perbaikan_Penulisan.csv",index=False)
+df.to_csv(Path("Data_Perbaikan")/"02_Perbaikan_Penulisan.csv",index=False)

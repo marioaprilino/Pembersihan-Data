@@ -1,0 +1,7 @@
+nama_kpi,pola_rumus,nilai,satuan
+Total Judul Game Unik,nunique(),9682.0,Game
+Total Publisher Unik,nunique(),1723.0,Publisher
+Total Developer Unik,nunique(),3110.0,Developer
+Total Ukuran Game (Size),sum(),39918306.6,MB
+Rata-rata Ukuran Game (Size),mean(),5207.19,MB
+Rasio Game Digital Only,rasio (digital / total),61.19,Persen (%)

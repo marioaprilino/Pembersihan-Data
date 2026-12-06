@@ -1,0 +1,17 @@
+nama_kolom,peran_kolom,tipe_data,jumlah_terisi
+ID,Identitas,int64,9682
+GamePSID,Identitas,int64,9682
+GameName,Identitas,str,9682
+Publisher,Kategori,str,9682
+ReleaseYear,Waktu,float64,8948
+ReleaseDate,Waktu,datetime64[us],8948
+Developer,Kategori,str,9682
+Genre,Kategori,str,9682
+Features,Atribut Pendukung,str,1746
+Size,Ukuran (Angka),float64,7666
+Medium,Kategori,str,9682
+Hardware,Atribut Pendukung,str,1511
+CompletionTime(Hours),Atribut Pendukung,str,2229
+is_Digital_game,Atribut Pendukung,bool,9682
+is_Physical_game,Atribut Pendukung,bool,9682
+OfficialWebsite,Atribut Pendukung,str,8086

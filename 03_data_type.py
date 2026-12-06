@@ -3,7 +3,7 @@ import pandas as pd
 from pathlib import Path
 
 #Membaca Data Dengan Pandas
-df = pd.read_csv(Path("Data_Perbaikan")/"Perbaikan_Penulisan.csv")
+df = pd.read_csv(Path("Data_Perbaikan")/"02_Perbaikan_Penulisan.csv")
 
 #Cek tipe data 
 cek_tipe_data = df[["ReleaseYear", "ReleaseDate", "is_Digital_game", "is_Physical_game"]].dtypes
@@ -22,4 +22,4 @@ print(f"Jenis tipe data setelah diubah: \n{cek_tipe_data}")
 print()
 
 #Simpan Hasil
-df.to_csv(Path("Data_Perbaikan")/"Perbaikan_Tipe_Data.csv",index=False)
+df.to_csv(Path("Data_Perbaikan")/"03_Perbaikan_Tipe_Data.csv",index=False)

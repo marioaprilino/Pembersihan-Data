@@ -1,0 +1,484 @@
+Genre,total,banyak,rata2,rasio_size_persen,rasio_jumlah_persen
+"Action-RPG, Role Playing",1936029.56,220,9680.15,4.85,2.27
+First Person Shooter,1719396.72,194,9881.59,4.31,2.0
+"Role Playing, Turn Based",1604644.8,221,8145.41,4.02,2.28
+Fighting,1545872.24,176,9256.72,3.87,1.82
+Shoot 'em up,1478009.84,528,3389.93,3.7,5.45
+Adventure,1421707.04,471,3791.22,3.56,4.86
+Action-Adventure,1394706.68,353,4572.81,3.49,3.65
+Hack & Slash,1313762.4,121,12754.97,3.29,1.25
+"Adventure, Visual Novel",1300230.84,40,33339.25,3.26,0.41
+Visual Novel,1249845.32,393,3930.33,3.13,4.06
+"Open World, Action-Adventure",1113261.68,64,18554.36,2.79,0.66
+Platformer,1003553.2,736,1661.51,2.51,7.6
+"Sports, Football",845875.12,69,14584.05,2.12,0.71
+Third Person Shooter,765900.88,68,13436.86,1.92,0.7
+"Open World, Action-RPG, Role Playing",762989.88,41,19074.75,1.91,0.42
+"Automobile, Simulation Racing",657930.24,33,21931.01,1.65,0.34
+Music,610270.84,115,5497.94,1.53,1.19
+"Sports, Basketball",595536.36,30,22056.9,1.49,0.31
+"Adventure, Point & Click",592668.76,243,2718.66,1.48,2.51
+"Role Playing, Strategy, Turn Based",589491.64,93,7017.76,1.48,0.96
+"Open World, Third Person Shooter",513597.44,20,28533.19,1.29,0.21
+Simulation,439569.68,194,2730.25,1.1,2.0
+Simulation Racing,431636.48,21,20554.12,1.08,0.22
+Puzzle,419287.96,582,845.34,1.05,6.01
+"Sports, Baseball",418655.8,34,13505.03,1.05,0.35
+"Action-RPG, Role Playing, Hack & Slash",403046.4,25,17523.76,1.01,0.26
+"Action Horror, Third Person Shooter",386816.0,19,21489.78,0.97,0.2
+Survival Horror,375783.2,78,5446.13,0.94,0.81
+Action,375743.64,559,846.27,0.94,5.77
+"Automobile, Arcade Racing",373760.0,130,3460.74,0.94,1.34
+"Strategy, Turn Based",331810.36,130,3130.29,0.83,1.34
+Beat 'em up,298282.64,155,2161.47,0.75,1.6
+"Role Playing, Real Time",272448.8,16,18163.25,0.68,0.17
+"Role Playing, Turn Based, Dungeon Crawler",266951.52,61,4943.55,0.67,0.63
+"Open World, Stealth",266188.8,10,33273.6,0.67,0.1
+"Sports, Wrestling",260967.52,14,21747.29,0.65,0.14
+Dance,254147.12,16,16943.14,0.64,0.17
+"Third Person Shooter, Stealth",254023.68,13,23093.06,0.64,0.13
+"Puzzle, Platformer",245951.72,158,1696.22,0.62,1.63
+"Open World, Action-RPG, Role Playing, Stealth",242104.32,7,34586.33,0.61,0.07
+"Sports, American Football",228013.96,18,14250.87,0.57,0.19
+"Aerial, Vehicular Combat",190102.88,33,6336.76,0.48,0.34
+"Automobile, Simulation Racing, Sports",188897.28,11,23612.16,0.47,0.11
+"Action-Adventure, Stealth",188354.0,18,11079.65,0.47,0.19
+"Sports, Hockey",185342.84,14,15445.24,0.46,0.14
+"Battle Royale, First Person Shooter",184145.92,6,30690.99,0.46,0.06
+"Open World, First Person Shooter, Third Person Shooter",177960.96,3,59320.32,0.45,0.03
+"Open World, First Person Shooter, Stealth",168468.48,8,24066.93,0.42,0.08
+"First Person Shooter, Stealth",162560.0,14,20320.0,0.41,0.14
+"Simulation, Management",162396.16,96,1956.58,0.41,0.99
+"Action-RPG, Role Playing, MMO, Dungeon Crawler",159969.28,6,26661.55,0.4,0.06
+"Sports, Cycling",159354.88,11,17706.1,0.4,0.11
+"Action Horror, First Person Shooter",157465.36,17,10497.69,0.39,0.18
+"Puzzle, Adventure",152926.36,52,3324.49,0.38,0.54
+"Strategy, Real Time",152793.88,54,2938.34,0.38,0.56
+"Action-RPG, Role Playing, Third Person Shooter",141168.64,6,23528.11,0.35,0.06
+"Open World, Survival",125355.48,10,13928.39,0.31,0.1
+"Action Horror, Third Person Shooter, Stealth",124753.92,2,62376.96,0.31,0.02
+Stealth,123063.48,36,4557.91,0.31,0.37
+"Open World, First Person Shooter, Role Playing, Dungeon Crawler",122388.48,6,20398.08,0.31,0.06
+"Fishing, Sports",116766.72,22,5838.34,0.29,0.23
+"Action-RPG, Role Playing, Dungeon Crawler",111214.56,25,4633.94,0.28,0.26
+Action Horror,110327.24,13,8486.71,0.28,0.13
+Party,108903.16,83,1578.31,0.27,0.86
+"Automobile, Vehicular Combat",108210.36,26,4704.8,0.27,0.27
+"Automobile, Simulation Racing, Sports, Motocross",105461.76,9,13182.72,0.26,0.09
+"Open World, Third Person Shooter, Stealth",105103.36,4,26275.84,0.26,0.04
+"Metroidvania, Platformer",104802.84,89,1310.04,0.26,0.92
+"Action Horror, Open World",104683.52,5,20936.7,0.26,0.05
+"Action-RPG, Role Playing, MMO",104413.24,8,13051.66,0.26,0.08
+"Open World, Action-RPG, Role Playing, MMO",98775.04,6,16462.51,0.25,0.06
+"Battle Royale, First Person Shooter, Third Person Shooter",95047.68,4,23761.92,0.24,0.04
+"Adventure, Collection, Point & Click",94503.96,3,31501.32,0.24,0.03
+"Fighting, Mech",94332.32,13,7256.33,0.24,0.13
+"Automobile, Open World, Arcade Racing",92262.4,6,15377.07,0.23,0.06
+"Dance, Music",88862.76,12,8078.43,0.22,0.12
+"Stealth, Survival Horror",83128.32,9,9236.48,0.21,0.09
+"Open World, Role Playing, Turn Based",80855.04,2,40427.52,0.2,0.02
+"Open World, Action-RPG, Role Playing, MMO, Dungeon Crawler",80670.72,2,40335.36,0.2,0.02
+"Open World, Role Playing, Third Person Shooter",78776.32,2,39388.16,0.2,0.02
+Role Playing,75632.32,4,18908.08,0.19,0.04
+"Sports, Golf",75274.52,20,4427.91,0.19,0.21
+"Sports, Equestrian Sports",72109.28,14,6009.11,0.18,0.14
+"Open World, Stealth, Beat 'em up",69898.24,2,34949.12,0.18,0.02
+"Automobile, Arcade Racing, Vehicular Combat",68639.28,12,6239.93,0.17,0.12
+Card & Board,64648.24,68,1219.78,0.16,0.7
+"Third Person Shooter, Stealth, Platformer",64634.88,3,21544.96,0.16,0.03
+"Open World, Hack & Slash",63733.76,3,21244.59,0.16,0.03
+Run & Gun,62602.04,80,907.28,0.16,0.83
+"Battle Royale, Third Person Shooter",60262.4,7,8608.91,0.15,0.07
+Management,60239.8,60,1338.66,0.15,0.62
+"Role Playing, MMO",59371.52,4,14842.88,0.15,0.04
+"Role Playing, Strategy, Turn Based, Visual Novel",58142.72,12,5285.7,0.15,0.12
+"First Person Shooter, On Rails",57472.56,29,1981.81,0.14,0.3
+"Action-RPG, Role Playing, Collectable Card Game",56207.36,5,11241.47,0.14,0.05
+"Sports, Rugby",56176.64,9,6241.85,0.14,0.09
+"Open World, Third Person Shooter, Beat 'em up",54876.16,3,18292.05,0.14,0.03
+Survival,52347.92,21,2755.15,0.13,0.22
+"Mech, Strategy, Turn Based",50974.72,4,12743.68,0.13,0.04
+"First Person Shooter, Role Playing, Dungeon Crawler",50688.0,2,25344.0,0.13,0.02
+"Metroidvania, Open World, Stealth, Beat 'em up",50380.8,1,50380.8,0.13,0.01
+"Sports, Cricket",49735.68,6,9947.14,0.12,0.06
+"First Person Shooter, Third Person Shooter, Aerial, Vehicular Combat",49582.08,1,49582.08,0.12,0.01
+"Third Person Shooter, Action-Adventure",49541.12,4,12385.28,0.12,0.04
+"Open World, Action-Adventure, Stealth",49203.2,1,49203.2,0.12,0.01
+"Action-Adventure, Mech",47800.32,1,47800.32,0.12,0.01
+Strategy,47213.8,26,1815.92,0.12,0.27
+"First Person Shooter, Mech",45834.24,4,11458.56,0.11,0.04
+"Simulation Racing, Sports, Motocross",45629.44,4,11407.36,0.11,0.04
+"Battle Royale, Open World, Action-RPG, First Person Shooter, Role Playing, Third Person Shooter, Survival, MMO",44994.56,1,44994.56,0.11,0.01
+"Sports, Mixed Martial Arts",44871.68,2,22435.84,0.11,0.02
+"Open World, Action-RPG, Role Playing, Third Person Shooter",44032.0,4,44032.0,0.11,0.04
+"Strategy, Tower Defence",43471.48,29,1671.98,0.11,0.3
+"Arcade Racing, Naval",42375.84,8,5296.98,0.11,0.08
+"Open World, Role Playing, Real Time",42086.4,1,42086.4,0.11,0.01
+"Platformer, Hack & Slash",41707.52,8,6951.25,0.1,0.08
+Roguelite,41597.64,25,1808.59,0.1,0.26
+"Open World, First Person Shooter, Role Playing, Third Person Shooter",40970.24,1,40970.24,0.1,0.01
+"Action, Mech",40714.24,8,5089.28,0.1,0.08
+"Action Horror, Open World, Third Person Shooter",40427.52,1,40427.52,0.1,0.01
+"Action Horror, First Person Shooter, Platformer",40222.72,1,40222.72,0.1,0.01
+"Action-RPG, First Person Shooter, Role Playing, Stealth",40017.92,1,40017.92,0.1,0.01
+"Open World, Action-RPG, Role Playing, Stealth, Hack & Slash",39936.0,1,39936.0,0.1,0.01
+Sports,39680.92,35,1322.7,0.1,0.36
+"Hunting, First Person Shooter, Sports",39571.84,14,3043.99,0.1,0.14
+"Sports, Australian Football",39475.2,2,19737.6,0.1,0.02
+"Sports, Tennis",38548.16,14,2753.44,0.1,0.14
+"Third Person Shooter, Platformer",37980.16,3,12660.05,0.1,0.03
+"Platformer, Collection",37336.56,17,2489.1,0.09,0.18
+"Strategy, Management, Real Time",36458.48,8,4557.31,0.09,0.08
+"Fighting, Sports, Mixed Martial Arts",34611.2,2,17305.6,0.09,0.02
+"Action-RPG, Role Playing, Collection",34611.2,1,34611.2,0.09,0.01
+"First Person Shooter, Third Person Shooter, Stealth",34600.96,1,34600.96,0.09,0.01
+"Strategy, Management, Turn Based, Real Time",34129.92,6,5688.32,0.09,0.06
+"Action-RPG, Role Playing, Survival, Dungeon Crawler",33751.04,4,8437.76,0.08,0.04
+"Open World, Action-RPG, First Person Shooter, Role Playing, Third Person Shooter",32870.4,1,32870.4,0.08,0.01
+"Third Person Shooter, MMO",32706.56,4,8176.64,0.08,0.04
+"Open World, Action-RPG, Role Playing, Third Person Shooter, Dungeon Crawler",32389.12,1,32389.12,0.08,0.01
+"Action-Adventure, Survival",32317.44,4,8079.36,0.08,0.04
+"Strategy, Management, Turn Based",32184.32,4,8046.08,0.08,0.04
+"Automobile, Open World, First Person Shooter, Vehicular Combat",32092.16,1,32092.16,0.08,0.01
+"Automobile, Open World, Vehicular Combat, Beat 'em up",31641.6,1,31641.6,0.08,0.01
+"Sports, Skateboarding",31590.92,8,6318.18,0.08,0.08
+"First Person Shooter, Stealth, Survival Horror",31580.16,1,31580.16,0.08,0.01
+"Collectable Card Game, Card & Board",31512.52,16,2626.04,0.08,0.17
+"Stealth, Strategy, Real Time",31498.24,3,10499.41,0.08,0.03
+Arcade Racing,30800.24,13,2800.02,0.08,0.13
+"Roguelite, Role Playing, Turn Based",30527.52,18,2775.23,0.08,0.19
+"First Person Shooter, Third Person Shooter",29685.76,4,7421.44,0.07,0.04
+"Strategy, Hack & Slash, Real Time",29491.2,2,14745.6,0.07,0.02
+"Educational & Trivia, Party",29124.76,14,2080.34,0.07,0.14
+"Action-RPG, Role Playing, Hack & Slash, Dungeon Crawler",28282.88,3,14141.44,0.07,0.03
+"Role Playing, MMO, Dungeon Crawler",28241.92,2,14120.96,0.07,0.02
+"Automobile, Open World, Arcade Racing, Naval, Aerial",27617.28,1,27617.28,0.07,0.01
+"Third Person Shooter, Mech",26893.8,5,5378.76,0.07,0.05
+"Roguelite, First Person Shooter",26498.28,14,2649.83,0.07,0.14
+Educational & Trivia,25722.48,27,952.68,0.06,0.28
+"Action-Adventure, Sandbox",25518.08,4,6379.52,0.06,0.04
+"Action Horror, Action-Adventure",25354.24,1,25354.24,0.06,0.01
+"Adventure, Collection",25139.2,3,8379.73,0.06,0.03
+"Arcade Racing, Collection",24442.88,1,24442.88,0.06,0.01
+"Aerial, On Rails, Vehicular Combat, Shoot 'em up",24309.76,2,12154.88,0.06,0.02
+"Open World, First Person Shooter",24299.52,3,8099.84,0.06,0.03
+"Hunting, First Person Shooter, Third Person Shooter, Sports",23879.68,3,7959.89,0.06,0.03
+Sandbox,23781.56,16,1486.35,0.06,0.17
+"Open World, Action-RPG, Role Playing, Survival",22794.24,2,11397.12,0.06,0.02
+Mech,22191.88,5,4438.38,0.06,0.05
+"On Rails, Shoot 'em up",22013.36,7,3144.77,0.06,0.07
+"First Person Shooter, MMO",21913.6,2,10956.8,0.05,0.02
+"Third Person Shooter, Stealth, Mech",21790.72,1,21790.72,0.05,0.01
+Tower Defence,21739.2,31,836.12,0.05,0.32
+"Sports, Skateboarding, Collection",21544.96,1,21544.96,0.05,0.01
+"Third Person Shooter, Mech, Naval, Vehicular Combat",21544.96,5,4308.99,0.05,0.05
+"Open World, First Person Shooter, Role Playing",20981.76,1,20981.76,0.05,0.01
+"Roguelite, Shoot 'em up",20747.0,42,518.67,0.05,0.43
+"Naval, Vehicular Combat",20531.96,4,5132.99,0.05,0.04
+Collectable Card Game,19958.4,6,3326.4,0.05,0.06
+"Survival, Sandbox",19569.84,8,2795.69,0.05,0.08
+"Simulation, Strategy, Management",19404.8,3,6468.27,0.05,0.03
+"Arcade Racing, Aerial",19201.4,8,4800.35,0.05,0.08
+"First Person Shooter, MOBA",18851.84,2,9425.92,0.05,0.02
+"Sports, Boxing",18176.0,7,3029.33,0.05,0.07
+"Action-RPG, Role Playing, Beat 'em up, MMO",18022.4,1,18022.4,0.05,0.01
+"Role Playing, Hack & Slash, Real Time",17920.0,1,17920.0,0.04,0.01
+"Open World, First Person Shooter, Third Person Shooter, Survival, MMO",17817.6,2,8908.8,0.04,0.02
+"Mech, Hack & Slash",17520.64,5,3504.13,0.04,0.05
+"Sports, Skiing, Snowboarding",17510.4,1,17510.4,0.04,0.01
+"Fishing, Simulation, Sports",17418.24,5,3483.65,0.04,0.05
+"Platformer, Beat 'em up",17129.28,7,3425.86,0.04,0.07
+"Sports, Cue Sports",17042.4,11,1549.31,0.04,0.11
+"Role Playing, Platformer, Turn Based, Dungeon Crawler",16936.96,2,8468.48,0.04,0.02
+"Open World, Third Person Shooter, Survival",16814.08,1,16814.08,0.04,0.01
+"Fighting, Collection",16787.32,4,4196.83,0.04,0.04
+"Open World, Platformer",16384.0,1,16384.0,0.04,0.01
+"Roguelite, Platformer",15993.0,22,999.56,0.04,0.23
+MOBA,15913.36,5,3182.67,0.04,0.05
+"Stealth, Adventure",15892.48,2,7946.24,0.04,0.02
+"Adventure, Management",15882.24,5,3176.45,0.04,0.05
+"Open World, Simulation, Aerial, Vehicular Combat, MMO",14233.6,1,14233.6,0.04,0.01
+"First Person Shooter, Role Playing",13926.4,1,13926.4,0.03,0.01
+"Action-RPG, Role Playing, Strategy, Tower Defence",13916.16,2,6958.08,0.03,0.02
+"Role Playing, Platformer, Turn Based",13813.76,4,3453.44,0.03,0.04
+"Battle Royale, Third Person Shooter, Tower Defence",13701.12,2,6850.56,0.03,0.02
+"First Person Shooter, Third Person Shooter, Hack & Slash",13649.92,2,6824.96,0.03,0.02
+"Sports, Lacrosse",13608.96,2,6804.48,0.03,0.02
+"Action-RPG, Role Playing, Simulation",13066.24,2,6533.12,0.03,0.02
+"Automobile, Open World, Arcade Racing, Naval, Aerial, Sandbox",13066.24,2,6533.12,0.03,0.02
+"Action Horror, Open World, Role Playing, Dungeon Crawler",13004.8,2,6502.4,0.03,0.02
+Dungeon Crawler,12900.72,7,1842.96,0.03,0.07
+"Action-RPG, Role Playing, Stealth",12851.2,1,12851.2,0.03,0.01
+"Mech, Run & Gun",12851.2,4,3212.8,0.03,0.04
+Point & Click,12757.6,7,2126.27,0.03,0.07
+"Action-Adventure, Adventure, Visual Novel",12595.2,2,6297.6,0.03,0.02
+"Role Playing, Sandbox, Turn Based, Dungeon Crawler, Real Time",12421.12,1,12421.12,0.03,0.01
+"Open World, Role Playing, Simulation",12288.0,1,12288.0,0.03,0.01
+"Simulation, Sports, Equestrian Sports",12267.52,1,12267.52,0.03,0.01
+"Platformer, Run & Gun, Shoot 'em up",12162.0,5,2432.4,0.03,0.05
+"Role Playing, Beat 'em up",11980.8,2,5990.4,0.03,0.02
+"Role Playing, Dungeon Crawler",11909.92,5,2381.98,0.03,0.05
+"Puzzle, Party",11898.88,3,3966.29,0.03,0.03
+"Adventure, MMO",11468.8,2,5734.4,0.03,0.02
+"Automobile, Arcade Racing, Sports",11366.4,2,5683.2,0.03,0.02
+"Stealth, Platformer, Collection",11264.0,1,11264.0,0.03,0.01
+"Collection, Visual Novel",11141.12,5,5570.56,0.03,0.05
+"Puzzle, Music",10862.36,3,3620.79,0.03,0.03
+"First Person Shooter, Mech, On Rails",10854.4,2,5427.2,0.03,0.02
+"Stealth, Strategy, Turn Based",10752.0,2,5376.0,0.03,0.02
+"Roguelite, Role Playing",10649.6,3,3549.87,0.03,0.03
+"Action-RPG, Role Playing, Management",10551.2,6,1758.53,0.03,0.06
+"Aerial, Vehicular Combat, MMO",10506.24,2,5253.12,0.03,0.02
+"Open World, Action",10496.0,4,2624.0,0.03,0.04
+"Role Playing, Point & Click",10383.36,1,10383.36,0.03,0.01
+"Sports, Bowling",10317.6,20,1289.7,0.03,0.21
+"Action-Adventure, Beat 'em up",10229.76,4,2557.44,0.03,0.04
+"Action-RPG, Role Playing, Simulation, Management, Dungeon Crawler",10188.8,1,10188.8,0.03,0.01
+"Roguelite, Dungeon Crawler",10179.84,15,678.66,0.03,0.15
+Collection,10148.48,14,922.59,0.03,0.14
+"Adventure, Survival",9994.24,2,4997.12,0.03,0.02
+"Metroidvania, First Person Shooter",9973.76,2,4986.88,0.02,0.02
+"Platformer, Music",9888.8,10,988.88,0.02,0.1
+"First Person Shooter, Strategy",9881.6,1,9881.6,0.02,0.01
+"Metroidvania, Role Playing, Platformer, Turn Based",9830.4,2,4915.2,0.02,0.02
+"First Person Shooter, Hack & Slash",9687.04,4,4843.52,0.02,0.04
+"Role Playing, Collectable Card Game, Turn Based",9451.52,2,4725.76,0.02,0.02
+"Platformer, Strategy, Tower Defence",9410.56,3,3136.85,0.02,0.03
+"Point & Click, Visual Novel",9359.36,2,4679.68,0.02,0.02
+"Hunting, Third Person Shooter, Sports",9318.4,1,9318.4,0.02,0.01
+"Third Person Shooter, Mech, Real Time",9011.2,1,9011.2,0.02,0.01
+"First Person Shooter, Survival Horror",8908.8,1,8908.8,0.02,0.01
+"Fighting, Visual Novel",8898.56,2,4449.28,0.02,0.02
+"Automobile, Simulation",8898.56,1,8898.56,0.02,0.01
+"Stealth, Platformer",8870.4,8,1267.2,0.02,0.08
+"Action Horror, Third Person Shooter, Survival Horror",8601.6,1,8601.6,0.02,0.01
+"Sports, Party",8478.72,2,4239.36,0.02,0.02
+"Open World, Simulation",8270.84,2,4135.42,0.02,0.02
+"Sports, Table Tennis",8269.56,7,1181.37,0.02,0.07
+"Sports, Health & Fitness",8175.16,4,2043.79,0.02,0.04
+"First Person Shooter, Third Person Shooter, Survival",8130.56,1,8130.56,0.02,0.01
+"Shoot 'em up, Collection",8089.52,10,808.95,0.02,0.1
+Pinball,8071.4,10,1008.92,0.02,0.1
+"Adventure, Platformer",7720.96,3,2573.65,0.02,0.03
+"Action, Beat 'em up",7700.48,4,1925.12,0.02,0.04
+"Open World, Party",7700.48,2,3850.24,0.02,0.02
+"Action-Adventure, Survival Horror",7382.36,5,1476.47,0.02,0.05
+"Metroidvania, Action-RPG, Role Playing",7249.92,1,7249.92,0.02,0.01
+"First Person Shooter, Puzzle",6875.2,5,1375.04,0.02,0.05
+"Survival Horror, Collection",6860.8,1,6860.8,0.02,0.01
+"Simulation, Sandbox, Management, Real Time",6860.8,1,6860.8,0.02,0.01
+"Roguelite, Hack & Slash",6633.48,12,737.05,0.02,0.12
+"Puzzle, Stealth, Platformer",6615.04,2,3307.52,0.02,0.02
+"Sandbox, MMO",6536.36,4,1634.09,0.02,0.04
+"Role Playing, Management, Turn Based, Dungeon Crawler",6379.52,2,3189.76,0.02,0.02
+"Strategy, Card & Board",6348.8,3,2116.27,0.02,0.03
+"Roguelite, Collectable Card Game, Turn Based",6283.8,4,1570.95,0.02,0.04
+"Platformer, Run & Gun",6146.96,16,384.18,0.02,0.17
+"Battle Royale, Aerial, Vehicular Combat",6103.04,1,6103.04,0.02,0.01
+"Sports, Handball",5918.72,3,1972.91,0.01,0.03
+"Automobile, Platformer, Vehicular Combat",5785.6,1,5785.6,0.01,0.01
+"Card & Board, Party",5754.88,2,2877.44,0.01,0.02
+"Volleyball, Sports",5745.4,4,1436.35,0.01,0.04
+"Strategy, Tower Defence, Real Time",5546.56,5,1109.31,0.01,0.05
+"Card & Board, Casino",5536.84,4,1384.21,0.01,0.04
+"Adventure, Collection, Visual Novel",5529.6,2,2764.8,0.01,0.02
+"Fighting, Shoot 'em up",5378.0,4,1344.5,0.01,0.04
+"Mech, Vehicular Combat",5242.88,1,5242.88,0.01,0.01
+"Battle Royale, Hack & Slash",5130.24,1,5130.24,0.01,0.01
+"First Person Shooter, Management",4966.4,1,4966.4,0.01,0.01
+"Platformer, Party",4950.48,4,1237.62,0.01,0.04
+"Roguelite, Aerial, Vehicular Combat",4853.76,1,4853.76,0.01,0.01
+"Battle Royale, Naval, Vehicular Combat",4802.56,1,4802.56,0.01,0.01
+"Metroidvania, Action-Adventure",4748.8,10,678.4,0.01,0.1
+"Roguelite, Action-Adventure",4743.64,4,1185.91,0.01,0.04
+"Role Playing, Sports",4741.12,1,4741.12,0.01,0.01
+"Mech, Shoot 'em up",4730.88,2,2365.44,0.01,0.02
+"Automobile, Arcade Racing, Naval",4628.48,1,4628.48,0.01,0.01
+"Automobile, Arcade Racing, Platformer",4608.0,1,4608.0,0.01,0.01
+Battle Royale,4591.68,4,1147.92,0.01,0.04
+"Fishing, Simulation, Sports, Management",4464.64,1,4464.64,0.01,0.01
+"Simulation, Strategy",4459.4,3,1486.47,0.01,0.03
+"Puzzle, Adventure, Platformer",4341.76,2,2170.88,0.01,0.02
+"Action-Adventure, Platformer",4332.2,2,2166.1,0.01,0.02
+"Action-RPG, Role Playing, Third Person Shooter, MMO",4300.8,2,4300.8,0.01,0.02
+"Roguelite, Role Playing, Management",4290.56,2,2145.28,0.01,0.02
+"Turn Based, Dungeon Crawler, Visual Novel",4270.08,1,4270.08,0.01,0.01
+Vehicular Combat,4229.12,1,4229.12,0.01,0.01
+"Strategy, Collectable Card Game, Turn Based",4034.56,1,4034.56,0.01,0.01
+"Role Playing, Platformer",4028.68,2,2014.34,0.01,0.02
+"Simulation, Strategy, Turn Based",4024.32,1,4024.32,0.01,0.01
+"Strategy, Shoot 'em up, Tower Defence",3921.92,1,3921.92,0.01,0.01
+"Action-RPG, Role Playing, Sandbox",3860.48,2,1930.24,0.01,0.02
+"Open World, Stealth, Simulation",3850.24,2,1925.12,0.01,0.02
+"Action-Adventure, Dungeon Crawler",3840.0,2,1920.0,0.01,0.02
+"Simulation, Sports, Boxing",3768.32,1,3768.32,0.01,0.01
+"Open World, First Person Shooter, Survival, Aerial, Vehicular Combat",3758.08,1,3758.08,0.01,0.01
+Casino,3758.08,4,1252.69,0.01,0.04
+"Strategy, Turn Based, Card & Board",3744.2,2,1872.1,0.01,0.02
+"Shoot 'em up, Hack & Slash",3737.6,1,3737.6,0.01,0.01
+"Sports, Golf, Party",3698.28,2,1849.14,0.01,0.02
+"Open World, Survival, Dungeon Crawler",3655.68,1,3655.68,0.01,0.01
+"Simulation Racing, Aerial",3635.2,1,3635.2,0.01,0.01
+"Platformer, Sports, Skateboarding",3629.48,4,907.37,0.01,0.04
+"Survival, Dungeon Crawler",3604.48,1,3604.48,0.01,0.01
+"Beat 'em up, Shoot 'em up",3553.28,2,1776.64,0.01,0.02
+"Arcade Racing, Sports, Skating",3543.04,1,3543.04,0.01,0.01
+"Open World, Action-RPG, Role Playing, Platformer, Management",3532.8,1,3532.8,0.01,0.01
+"Role Playing, Collection, Turn Based",3532.8,4,3532.8,0.01,0.04
+"Automobile, Arcade Racing, Sports, Motocross",3471.36,1,3471.36,0.01,0.01
+"MMO, Casino",3133.44,1,3133.44,0.01,0.01
+"Open World, First Person Shooter, Survival, MMO",3092.48,1,3092.48,0.01,0.01
+"Sports, Skiing",3049.08,5,1016.36,0.01,0.05
+"Sports, Snowboarding",3000.32,1,3000.32,0.01,0.01
+"Action-Adventure, Hack & Slash",2969.6,2,1484.8,0.01,0.02
+"Role Playing, Simulation, Sandbox",2897.56,2,1448.78,0.01,0.02
+"Roguelite, Strategy",2888.0,4,722.0,0.01,0.04
+"First Person Shooter, Platformer",2885.48,7,577.1,0.01,0.07
+"Battle Royale, First Person Shooter, Third Person Shooter, MMO",2846.72,1,2846.72,0.01,0.01
+Metroidvania,2756.6,2,1378.3,0.01,0.02
+"Battle Royale, Action",2754.56,1,2754.56,0.01,0.01
+"Role Playing, Collection",2722.0,3,907.33,0.01,0.03
+"Survival, Management",2720.4,4,680.1,0.01,0.04
+"Card & Board, Casino, Party",2703.36,1,2703.36,0.01,0.01
+"Puzzle, Simulation",2687.0,9,335.88,0.01,0.09
+"Puzzle, Point & Click",2600.96,1,2600.96,0.01,0.01
+"Automobile, Open World",2560.0,1,2560.0,0.01,0.01
+"Automobile, Vehicular Combat, MOBA",2560.0,1,2560.0,0.01,0.01
+"Run & Gun, Collection",2530.0,6,421.67,0.01,0.06
+"Roguelite, Music",2467.84,1,2467.84,0.01,0.01
+"Adventure, Simulation",2426.88,1,2426.88,0.01,0.01
+"Roguelite, Action",2405.0,6,400.83,0.01,0.06
+"Roguelite, Strategy, Tower Defence",2334.72,2,1167.36,0.01,0.02
+"Role Playing, Management",2334.72,1,2334.72,0.01,0.01
+"Puzzle, Stealth",2282.12,2,1141.06,0.01,0.02
+"Roguelite, Action-RPG, Role Playing",2199.0,5,733.0,0.01,0.05
+"Sports, Darts",2099.2,1,2099.2,0.01,0.01
+"Metroidvania, Platformer, Collection",2060.92,2,1030.46,0.01,0.02
+"Stealth, Adventure, Strategy",2037.76,1,2037.76,0.01,0.01
+"Beat 'em up, Collection",2032.0,3,677.33,0.01,0.03
+"Role Playing, Music",1900.0,2,950.0,0.0,0.02
+"Sports, Football, Management",1895.0,3,631.67,0.0,0.03
+"Automobile, Open World, Arcade Racing, Vehicular Combat",1853.44,1,1853.44,0.0,0.01
+"Platformer, Strategy, Tower Defence, Real Time",1853.44,1,1853.44,0.0,0.01
+On Rails,1846.6,4,923.3,0.0,0.04
+"Mech, Aerial, Vehicular Combat",1843.2,1,1843.2,0.0,0.01
+"Puzzle, Role Playing, Collectable Card Game",1843.2,1,1843.2,0.0,0.01
+"First Person Shooter, Survival",1814.0,2,907.0,0.0,0.02
+"Puzzle, Action-Adventure",1755.0,4,438.75,0.0,0.04
+"Adventure, Pinball",1751.04,1,1751.04,0.0,0.01
+"Roguelite, Run & Gun",1720.0,5,573.33,0.0,0.05
+"Strategy, MMO, Real Time",1719.0,4,429.75,0.0,0.04
+"Open World, Survival, Sandbox",1710.08,1,1710.08,0.0,0.01
+"Shoot 'em up, Party",1704.0,2,852.0,0.0,0.02
+"Action-Adventure, Party",1689.6,1,1689.6,0.0,0.01
+"Sports, Dodgeball",1647.0,4,411.75,0.0,0.04
+"First Person Shooter, Puzzle, Platformer",1597.44,1,1597.44,0.0,0.01
+"First Person Shooter, Party",1587.2,1,1587.2,0.0,0.01
+"Card & Board, Pinball",1539.0,4,513.0,0.0,0.04
+"Sports, Surfing",1536.0,2,1536.0,0.0,0.02
+"Roguelite, Survival Horror",1476.0,5,295.2,0.0,0.05
+Open World,1443.84,2,1443.84,0.0,0.02
+"Roguelite, Platformer, Dungeon Crawler",1408.0,6,234.67,0.0,0.06
+"Hack & Slash, Management",1381.0,2,690.5,0.0,0.02
+"Metroidvania, Platformer, Pinball",1361.92,1,1361.92,0.0,0.01
+"On Rails, Music",1341.44,2,1341.44,0.0,0.02
+"Metroidvania, Action-RPG, Role Playing, Platformer",1331.2,2,1331.2,0.0,0.02
+"Puzzle, Shoot 'em up",1331.2,1,1331.2,0.0,0.01
+"Sports, Bullfighting",1322.0,2,661.0,0.0,0.02
+"First Person Shooter, Aerial, Vehicular Combat",1320.96,1,1320.96,0.0,0.01
+"Roguelite, Strategy, Turn Based",1316.0,2,658.0,0.0,0.02
+"Strategy, Sports, Football, Turn Based",1310.0,3,436.67,0.0,0.03
+"Roguelite, Third Person Shooter",1290.24,1,1290.24,0.0,0.01
+"Puzzle, Role Playing",1264.0,4,316.0,0.0,0.04
+"Open World, Action-RPG, Role Playing, Naval, Vehicular Combat",1252.0,2,626.0,0.0,0.02
+"Roguelite, Stealth, Platformer",1239.04,1,1239.04,0.0,0.01
+"Roguelite, Shoot 'em up, Dungeon Crawler",1218.56,2,1218.56,0.0,0.02
+"Roguelite, Strategy, Real Time",1217.0,2,608.5,0.0,0.02
+"Open World, Roguelite, Survival",1202.0,3,400.67,0.0,0.03
+"Simulation, Management, Real Time",1170.0,2,585.0,0.0,0.02
+"Puzzle, Visual Novel",1157.12,1,1157.12,0.0,0.01
+"Roguelite, Stealth, Turn Based",1126.4,1,1126.4,0.0,0.01
+"Automobile, Vehicular Combat, Shoot 'em up",1064.96,1,1064.96,0.0,0.01
+"Battle Royale, Beat 'em up",1024.0,2,512.0,0.0,0.02
+"Strategy, Sports, Football",1019.0,2,509.5,0.0,0.02
+"Volleyball, Sports, Football, Tennis",997.0,2,498.5,0.0,0.02
+"Role Playing, Beat 'em up, Dungeon Crawler",979.0,1,979.0,0.0,0.01
+"Puzzle, Adventure, Point & Click",944.0,1,944.0,0.0,0.01
+"Simulation, Aerial, Vehicular Combat",927.0,1,927.0,0.0,0.01
+"Role Playing, Turn Based, Card & Board",916.0,2,916.0,0.0,0.02
+"Roguelite, Survival",897.0,1,897.0,0.0,0.01
+"Open World, Role Playing, Strategy, Hack & Slash",891.0,1,891.0,0.0,0.01
+"Management, Tower Defence",865.0,3,288.33,0.0,0.03
+"Puzzle, Educational & Trivia",865.0,1,865.0,0.0,0.01
+"Sports, Collection",860.0,1,860.0,0.0,0.01
+"Metroidvania, Role Playing, Platformer",820.0,1,820.0,0.0,0.01
+"Automobile, Arcade Racing, Simulation",816.0,2,408.0,0.0,0.02
+"Mech, On Rails, Shoot 'em up",808.0,1,808.0,0.0,0.01
+"Battle Royale, Role Playing, MMO",806.0,1,806.0,0.0,0.01
+"Roguelite, Platformer, Run & Gun",784.0,3,261.33,0.0,0.03
+"Roguelite, Role Playing, Turn Based, Dungeon Crawler",730.0,4,182.5,0.0,0.04
+"Open World, Adventure",657.0,1,657.0,0.0,0.01
+"Sports, Dodgeball, Party",634.0,1,634.0,0.0,0.01
+"Run & Gun, Shoot 'em up",620.0,4,155.0,0.0,0.04
+"Arcade Racing, Sports, Cycling",615.0,1,615.0,0.0,0.01
+"Management, Point & Click",602.0,1,602.0,0.0,0.01
+"Action-Adventure, Management",594.0,1,594.0,0.0,0.01
+"Roguelite, Role Playing, Dungeon Crawler",590.0,2,295.0,0.0,0.02
+"Survival, Card & Board",585.0,1,585.0,0.0,0.01
+"First Person Shooter, Shoot 'em up",568.0,1,568.0,0.0,0.01
+"Strategy, MOBA, Real Time",543.0,1,543.0,0.0,0.01
+"Action-RPG, Role Playing, Beat 'em up",480.0,1,480.0,0.0,0.01
+"Platformer, Run & Gun, Collection",466.0,1,466.0,0.0,0.01
+"Simulation, Music",457.0,1,457.0,0.0,0.01
+"On Rails, Beat 'em up",442.0,2,221.0,0.0,0.02
+"Puzzle, Card & Board",438.0,1,438.0,0.0,0.01
+"Metroidvania, Role Playing",434.0,2,217.0,0.0,0.02
+"Open World, Adventure, Aerial",405.0,1,405.0,0.0,0.01
+"Simulation, Sandbox",403.0,1,403.0,0.0,0.01
+"Role Playing, Stealth",403.0,1,403.0,0.0,0.01
+"Platformer, Sports, Snowboarding",360.0,1,360.0,0.0,0.01
+"Role Playing, Tower Defence",305.0,1,305.0,0.0,0.01
+"Platformer, Tower Defence",302.0,1,302.0,0.0,0.01
+"Roguelite, Puzzle",280.0,1,280.0,0.0,0.01
+"Puzzle, Tower Defence",258.0,1,258.0,0.0,0.01
+"Survival, Simulation",255.0,1,255.0,0.0,0.01
+"Casino, Party",253.0,1,253.0,0.0,0.01
+"Roguelite, Role Playing, Collectable Card Game, Turn Based",246.0,1,246.0,0.0,0.01
+"Action, Party",246.0,1,246.0,0.0,0.01
+"Platformer, Sports, Cycling",208.0,1,208.0,0.0,0.01
+"Shoot 'em up, Management",181.0,1,181.0,0.0,0.01
+"First Person Shooter, Sandbox",177.0,1,177.0,0.0,0.01
+"Roguelite, On Rails",154.0,1,154.0,0.0,0.01
+"Hack & Slash, Dungeon Crawler",148.0,1,148.0,0.0,0.01
+"Simulation, Sports, Equestrian Sports, Management",139.0,1,139.0,0.0,0.01
+"Simulation, Sports, Football, Management",136.0,1,136.0,0.0,0.01
+"Puzzle, Role Playing, Turn Based",115.0,1,115.0,0.0,0.01
+"Platformer, Shoot 'em up",109.0,1,109.0,0.0,0.01
+"Run & Gun, Beat 'em up",95.0,1,95.0,0.0,0.01
+"Metroidvania, Platformer, Run & Gun",78.0,1,78.0,0.0,0.01
+"Simulation, Sandbox, Management",43.0,1,43.0,0.0,0.01
+"Vehicular Combat, Shoot 'em up",32.0,1,32.0,0.0,0.01
+Tidak Diketahui,0.0,787,,0.0,8.13
+"Puzzle, Collection",0.0,1,,0.0,0.01
+"Mech, On Rails, Shoot 'em up, Collection",0.0,1,,0.0,0.01
+"Platformer, Strategy",0.0,1,,0.0,0.01
+"Action-Adventure, Collection",0.0,1,,0.0,0.01
+"Open World, Action-RPG, Role Playing, Collection",0.0,1,,0.0,0.01
+"Arcade Racing, Aerial, Vehicular Combat",0.0,1,,0.0,0.01
+"Open World, First Person Shooter, Stealth, Survival Horror",0.0,2,,0.0,0.02
+"Roguelite, Collectable Card Game",0.0,1,,0.0,0.01
+"Collection, Party",0.0,2,,0.0,0.02
+"Role Playing, Strategy, Real Time",0.0,2,,0.0,0.02
+"Action-RPG, Role Playing, Platformer",0.0,3,,0.0,0.03
+"Role Playing, Mech, Strategy, Turn Based",0.0,1,,0.0,0.01
+"Fishing, Hunting, Sports",0.0,1,,0.0,0.01
+"First Person Shooter, Third Person Shooter, Mech",0.0,1,,0.0,0.01
+"Role Playing, Strategy, Turn Based, Dungeon Crawler",0.0,2,,0.0,0.02
+"Automobile, Sports, Motocross",0.0,2,,0.0,0.02
+"Automobile, Vehicular Combat, Turn Based",0.0,2,,0.0,0.02
+"Metroidvania, Action-Adventure, Platformer",0.0,2,,0.0,0.02
+"Survival, Party",0.0,1,,0.0,0.01
+"Sports, Beat 'em up, Football",0.0,1,,0.0,0.01
+"Sports, Darts, Educational & Trivia",0.0,2,,0.0,0.02
+"Sports, Cycling, Skiing, Snowboarding",0.0,1,,0.0,0.01
+"Survival, Simulation, Sandbox, Management",0.0,1,,0.0,0.01

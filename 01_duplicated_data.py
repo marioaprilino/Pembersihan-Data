@@ -19,4 +19,4 @@ data_duplicate = df["GamePSID"].duplicated().sum()
 print(f"jumlah data duplikat setelah dihapus= {data_duplicate}")
 
 #Simpan Hasil
-df.to_csv(Path("Data_Perbaikan")/"Perbaikan_Data_Duplicate.csv",index=False)
+df.to_csv(Path("Data_Perbaikan")/"01_Perbaikan_Data_Duplicate.csv",index=False)

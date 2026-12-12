@@ -1,0 +1,13 @@
+KETERANGAN REVISI FILE TUGAS LAMA (FILE LAMA TIDAK DITIMPA)
+
+1. Nama file input di analisis.py tertulis Data_Perbaikan/Perbaikan_Tipe_Data.csv,
+   sedangkan keluaran 03_data_type.py bernama Data_Perbaikan/03_Perbaikan_Tipe_Data.csv.
+   Pada app.py jalur pembacaan langsung diarahkan ke 03_Perbaikan_Tipe_Data.csv.
+2. Empat baris kolom Size bernilai di atas 100.000 MB dan habis dibagi 1.024
+   (diduga satuan KB tercatat sebagai MB). Koreksi opsional disediakan lewat
+   sakelar sidebar di app.py tanpa mengubah CSV lama.
+3. Kolom boolean is_Digital_game dan is_Physical_game seluruhnya bernilai False
+   (9.682 baris), sehingga perhitungan rasio digital di app.py mengacu pada
+   kolom Medium ("Digital Only").
+4. Kolom ReleaseYear kembali terbaca sebagai float64 karena 734 baris kosong;
+   app.py membacanya eksplisit dengan dtype={"ReleaseYear": "Int64"}.
